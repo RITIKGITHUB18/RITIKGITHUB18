@@ -65,10 +65,10 @@ src="https://img.shields.io/github/followers/RITIKGITHUB18?logo=github&style=for
 
 
 <br/><br/>
-<h2 align='center'>Top Repositories</h2>
+<!-- <h2 align='center'>Top Repositories</h2>
 <br/><br/>
 <div width="100%" align="center"><a href="https://github.com/RITIKGITHUB18/Quark" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=RITIKGITHUB18&repo=Quark&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=0d1117&hide_border=false&locale=en" /></a><a href="https://github.com/RITIKGITHUB18/next-auth" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=RITIKGITHUB18&repo=next-auth&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=0d1117&hide_border=false&locale=en" /></a></div>
-<br /><br /><br /><br />
+<br /><br /><br /><br /> -->
 
 <br /><br /><br /><br />
 
