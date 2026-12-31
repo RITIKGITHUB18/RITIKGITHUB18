@@ -21,7 +21,7 @@
  </a></p>
 <p>* 🚀 I'm currently working in<a href="http://cred.club"> CRED CLUB </a> as a frontend engineer</p>
 
-<p>* 🧠  I'm learning Cache Management, System Design, Advance-Sql</p>
+<!-- <p>* 🧠  I'm learning Cache Management, System Design, Advance-Sql</p> -->
 <p>* 🤝  I'm open to collaborating on Web-Dev Project, Eager to learn new Tech-Stack</p>
 <p>* 🤫 Secret Identity: Often working undercover, you may not see me, but my impact on the web is undeniable.</p>
 
