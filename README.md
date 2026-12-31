@@ -12,14 +12,14 @@
 <img align="right"   style="border: solid 4px rgb(103, 211, 70); " alt="coding" height="350" width="400" src="https://cdn.shopify.com/s/files/1/0656/7775/4610/t/10/assets/18a4949fc9c8067172d3b96e302e7097-1682520109776_360x.gif?v=1682520112">
 
 <div align="left">
- <p>* 🌍  I'm based in Pune, India</p>
+ <p>* 🌍  I'm based in Bengaluru, India</p>
  <p>* 📄 Know about my experiences <a href="https://drive.google.com/file/d/1LSpMM0lg5iQMmJTS8DUpGrJlO5H_ARfc/view?usp=drive_link" >
   Resume
  </a></p>
  <p>* 📫Please feel free to contact <a href="mailto:ritikrog90@gmail.com">
   ritikrog90@gmail.com
  </a></p>
-<p>* 🚀 I'm currently working on<a href="http://aitpune-web.vercel.app/"> College Website Development</a> + Some Freelancing Projects</p>
+<p>* 🚀 I'm currently working in<a href="http://cred.club"> CRED CLUB </a> as a frontend engineer</p>
 
 <p>* 🧠  I'm learning Cache Management, System Design, Advance-Sql</p>
 <p>* 🤝  I'm open to collaborating on Web-Dev Project, Eager to learn new Tech-Stack</p>
