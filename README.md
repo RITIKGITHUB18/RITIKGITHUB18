@@ -13,7 +13,7 @@
 
 <div align="left">
  <p>* 🌍  I'm based in Pune, India</p>
- <p>* 📄 Know about my experiences <a href="https://drive.google.com/drive/folders/1_DU8EZeTS1_-Y2HWhjXl_8RtqObxxUEb?usp=sharing">
+ <p>* 📄 Know about my experiences <a href="https://drive.google.com/file/d/1LSpMM0lg5iQMmJTS8DUpGrJlO5H_ARfc/view?usp=drive_link" >
   Resume
  </a></p>
  <p>* 📫Please feel free to contact <a href="mailto:ritikrog90@gmail.com">
